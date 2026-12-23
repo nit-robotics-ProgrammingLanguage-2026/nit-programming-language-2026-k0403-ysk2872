@@ -1,0 +1,13 @@
+schema: "classroom50/repo-config/v1"
+classroom: "nit-programming-language-2026"
+assignment: "k0403"
+secret: "nmm2dsr0"
+owner:
+  username: "ysk2872"
+  id: 337266518
+  accepted_at: "2026-12-23T09:50:41Z"
+source:
+  owner: "nit-robotics-ProgrammingLanguage-2026"
+  owner_id: 326343566
+  repo: "template-task0403-casting_the_calc_result"
+  branch: "main"
